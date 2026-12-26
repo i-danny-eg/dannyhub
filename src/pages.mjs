@@ -9,7 +9,7 @@ add({
     'DannyHub is a product company building new digital products, from first idea to daily use. See what we do and how to get in touch.',
   body: `    <section class="hero">
       <div class="container">
-        <p class="eyebrow">Digital products</p>
+        <p class="eyebrow">Company</p>
         <h1 class="display">We build new digital products, from first idea to daily use.</h1>
         <p class="lead">DannyHub is a product company. We design and engineer our own software, taking each one from an early concept to something people rely on every day.</p>
         <div class="btn-row hero-actions">
@@ -17,7 +17,7 @@ add({
           <a class="btn btn--ghost" href="#what-we-do">What we do</a>
         </div>
         <div class="hero-meta">
-          <span>Product design</span>
+          <span>Design</span>
           <span>Software engineering</span>
           <span>Platform and operations</span>
         </div>
