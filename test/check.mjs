@@ -100,7 +100,11 @@ for (const vp of VIEWPORTS) {
         if (!exists) problems.push(`${file} @${vp.name}: broken anchor ${href}`);
         continue;
       }
-      if (href.startsWith('http')) { problems.push(`${file}: external link ${href}`); continue; }
+      if (href.startsWith('http')) {
+        if (href.startsWith('https://i-danny-eg.github.io/dannyhub/')) continue; // the site's own published URL
+        problems.push(`${file}: external link ${href}`);
+        continue;
+      }
       const target = path.resolve(path.dirname(path.join(root, file)), href.split('#')[0]);
       if (!fs.existsSync(target)) problems.push(`${file} @${vp.name}: link target missing ${href}`);
     }

@@ -11,7 +11,7 @@ add({
       <div class="container">
         <p class="eyebrow">Digital products</p>
         <h1 class="display">We build new digital products, from first idea to daily use.</h1>
-        <p class="lead">DannyHub is a product company. We design and engineer software products of our own, and we take each one from an early concept to something people can rely on every day.</p>
+        <p class="lead">DannyHub is a product company. We design and engineer our own software, taking each one from an early concept to something people rely on every day.</p>
         <div class="btn-row hero-actions">
           <a class="btn btn--primary" href="contact.html">Contact us</a>
           <a class="btn btn--ghost" href="#what-we-do">What we do</a>
@@ -99,6 +99,9 @@ add({
         <p class="eyebrow">About</p>
         <h1 class="display">A company built to make new products.</h1>
         <p class="lead">DannyHub is an independent product company. We build software products of our own and stay with them from the first sketch to the years after launch.</p>
+        <div class="hero-meta">
+          <span>Building since 2020</span>
+        </div>
       </div>
     </section>
 
@@ -194,7 +197,7 @@ add({
       <div class="container">
         <p class="eyebrow">Products</p>
         <h1 class="display">New products are in development.</h1>
-        <p class="lead">We are building the first DannyHub products now. Nothing is public yet, and there is nothing to download today.</p>
+        <p class="lead">We are building the first DannyHub products now. They are not public yet.</p>
       </div>
     </section>
 
@@ -242,7 +245,7 @@ add({
       <div class="container">
         <p class="eyebrow">Contact</p>
         <h1 class="display">Contact DannyHub.</h1>
-        <p class="lead">Write to us about the company, our products, or anything you would like to ask. Email is the only contact channel we use, and it reaches the company directly.</p>
+        <p class="lead">Write to us about the company, our products, or anything you would like to ask. Your message reaches the company directly.</p>
       </div>
     </section>
 
@@ -252,7 +255,7 @@ add({
           <div>
             <span class="contact-label">Email</span>
             <a class="contact-mail" href="mailto:dannyhub.hq@yahoo.com">dannyhub.hq@yahoo.com</a>
-            <p class="contact-note">There is no contact form on this site. Messages sent to this address arrive in the DannyHub inbox, and anything that needs a reply gets one.</p>
+            <p class="contact-note">Messages sent to this address arrive in the DannyHub inbox, and anything that needs a reply gets one.</p>
           </div>
           <a class="btn btn--primary" href="mailto:dannyhub.hq@yahoo.com">Write an email</a>
         </div>
@@ -273,12 +276,16 @@ add({
                 <dd>DannyHub</dd>
               </div>
               <div>
+                <dt>Since</dt>
+                <dd>2020</dd>
+              </div>
+              <div>
                 <dt>Email</dt>
                 <dd><a href="mailto:dannyhub.hq@yahoo.com">dannyhub.hq@yahoo.com</a></dd>
               </div>
               <div>
-                <dt>Products</dt>
-                <dd>In development. See the <a href="products.html">products page</a>.</dd>
+                <dt>Official website</dt>
+                <dd><a href="https://i-danny-eg.github.io/dannyhub/">i-danny-eg.github.io/dannyhub</a></dd>
               </div>
             </dl>
           </div>
@@ -481,7 +488,7 @@ add({
           <p>We may restrict or block access to the site where we have reasonable grounds to believe these rules have been broken.</p>
 
           <h2 id="intellectual-property">4. Intellectual property</h2>
-          <p>The DannyHub name, the DannyHub logo and wordmark, and the text, design, layout, graphics and code of this website are owned by DannyHub or used with permission, and are protected by copyright, trademark and other laws.</p>
+          <p>The DannyHub name, the DannyHub logo and wordmark, and the text, design, layout, graphics and code of this website are owned by DannyHub or used with permission, and are protected by copyright and other applicable intellectual property laws.</p>
           <p>Nothing on this site gives you a licence to use them. In particular, you may not copy, reproduce, modify, distribute, publish, sell or use them commercially without our prior written consent, except where the law expressly allows it.</p>
 
           <h2 id="products">5. Products and availability</h2>
@@ -492,7 +499,7 @@ add({
           <p>The content of this website is general information about DannyHub. It is not professional, legal, financial or technical advice, and you should not rely on it as a substitute for advice suited to your own circumstances. While we try to keep the site accurate and current, we do not promise that everything on it is complete, accurate or up to date at all times.</p>
 
           <h2 id="external-links">7. External links</h2>
-          <p>This website does not currently link to third-party websites or services. If we add such links in future, they will be provided for convenience only. We do not control those sites, we are not responsible for their content or practices, and a link does not mean we endorse them.</p>
+          <p>This website may link to third-party websites and platforms. We are not responsible for their content, policies, or practices.</p>
 
           <h2 id="warranties">8. Disclaimer of warranties</h2>
           <p>This website is provided on an "as is" and "as available" basis. To the fullest extent permitted by law, we make no warranties, express or implied, about the site, including any warranty that it will be available without interruption or error, that defects will be corrected, or that it is accurate, complete or fit for a particular purpose.</p>
