@@ -507,7 +507,7 @@ add({
           <p>We may also suspend or withdraw the site, in whole or in part, without notice, including for maintenance or if we decide to stop operating it.</p>
 
           <h2 id="governing-law">11. Governing law</h2>
-          <p>These Terms are governed by the laws of the country in which DannyHub is established, and the courts of that country have non-exclusive jurisdiction over any dispute arising from them. If you have a concern, please write to us first at the address in section 13 so that we can try to resolve it directly.</p>
+          <p>These Terms are governed by the laws of the Arab Republic of Egypt. The courts of the Arab Republic of Egypt have non-exclusive jurisdiction over any dispute arising from these Terms. If you have a concern, please write to us first at the address in section 13 so that we can try to resolve it directly.</p>
 
           <h2 id="severability">12. Severability</h2>
           <p>If any part of these Terms is found to be invalid or unenforceable, that part will be treated as removed, and the remaining parts will continue to apply in full.</p>
