@@ -79,7 +79,7 @@ add({
           <div>
             <span class="contact-label">Email</span>
             <a class="contact-mail" href="mailto:dannyhub.hq@yahoo.com">dannyhub.hq@yahoo.com</a>
-            <p class="contact-note">Email is the only contact channel DannyHub uses. Messages sent here reach the company directly.</p>
+            <p class="contact-note">Messages sent here reach the company directly.</p>
           </div>
           <a class="btn btn--ghost" href="contact.html">Contact page</a>
         </div>

@@ -969,6 +969,32 @@ button {
   color: var(--accent);
 }
 
+/* Keep the published address on a single line at every width. */
+.footer-col a[href^='mailto:'] {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+  font-size: clamp(9.5px, 3vw, 13px);
+}
+
+@media (min-width: 620px) {
+  .footer-col a[href^='mailto:'] {
+    font-size: 13px;
+  }
+}
+
+@media (min-width: 900px) {
+  .footer-col a[href^='mailto:'] {
+    font-size: 10.5px;
+  }
+}
+
+@media (min-width: 1080px) {
+  .footer-col a[href^='mailto:'] {
+    font-size: 13.5px;
+  }
+}
+
 .footer-bottom {
   display: flex;
   flex-wrap: wrap;
