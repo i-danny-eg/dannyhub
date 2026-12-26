@@ -533,6 +533,46 @@ button {
   }
 }
 
+/* ---------- Statement block with a single link ---------- */
+
+.statement-block .h2 {
+  margin-bottom: 20px;
+}
+
+.statement-block .lead {
+  max-width: 58ch;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 26px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--line-strong);
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.text-link::after {
+  content: '\203A';
+  font-size: 19px;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+.text-link:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.text-link:hover::after {
+  transform: translateX(3px);
+}
+
 /* ---------- Cards / grid ---------- */
 
 .grid {
