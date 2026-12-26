@@ -1,5 +1,6 @@
 export const SITE = {
   name: 'DannyHub',
+  base: 'https://i-danny-eg.github.io/dannyhub/',
   email: 'dannyhub.hq@yahoo.com',
   copyright: '© 2020–2026 DannyHub. All rights reserved.',
   tagline: 'A product company building new digital products from first idea to daily use.',
@@ -93,7 +94,8 @@ function footer() {
   </footer>`;
 }
 
-export function page({ title, description, active = '', body, bodyId = 'top' }) {
+export function page({ title, description, active = '', body, bodyId = 'top', file = 'index.html' }) {
+  const canonical = SITE.base + (file === 'index.html' ? '' : file);
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -107,7 +109,15 @@ export function page({ title, description, active = '', body, bodyId = 'top' }) 
   <meta property="og:site_name" content="DannyHub">
   <meta property="og:title" content="${title}">
   <meta property="og:description" content="${description}">
-  <meta property="og:image" content="assets/img/og-image.png">
+  <meta property="og:url" content="${canonical}">
+  <meta property="og:image" content="${SITE.base}assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${title}">
+  <meta name="twitter:description" content="${description}">
+  <meta name="twitter:image" content="${SITE.base}assets/img/og-image.png">
+  <link rel="canonical" href="${canonical}">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="assets/img/favicon-16.png" sizes="16x16" type="image/png">
