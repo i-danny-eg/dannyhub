@@ -875,6 +875,11 @@ button {
   margin-bottom: 12px;
 }
 
+/* A paragraph that follows a bullet list in a panel keeps the same 12px rhythm. */
+.panel .bullet-list + p {
+  margin-top: 12px;
+}
+
 .bullet-list {
   list-style: none;
 }

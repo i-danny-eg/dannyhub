@@ -206,6 +206,10 @@ add({
           </div>
           <div class="panel">
             <h3 class="h3">What to expect</h3>
+            <ul class="bullet-list">
+              <li>Each product will be announced on this page first, with its own description, its purpose and how to use it.</li>
+              <li>Announcements will come when a product is ready for real use, not before.</li>
+            </ul>
             <p>Official announcements are published on this website. Our official platform accounts are linked in the footer.</p>
           </div>
         </div>
