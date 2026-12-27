@@ -100,7 +100,7 @@ for (const vp of VIEWPORTS) {
         continue;
       }
       if (href.startsWith('mailto:')) {
-        if (href !== 'mailto:dannyhub.hq@yahoo.com') problems.push(`${file}: unexpected mailto ${href}`);
+        if (href !== 'mailto:contact@dannyhub.cc.cd') problems.push(`${file}: unexpected mailto ${href}`);
         continue;
       }
       if (href.startsWith('#')) {

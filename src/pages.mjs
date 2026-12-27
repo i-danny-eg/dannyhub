@@ -78,7 +78,7 @@ add({
         <div class="contact-card">
           <div>
             <span class="contact-label">Email</span>
-            <a class="contact-mail" href="mailto:dannyhub.hq@yahoo.com">dannyhub.hq@yahoo.com</a>
+            <a class="contact-mail" href="mailto:contact@dannyhub.cc.cd">contact@dannyhub.cc.cd</a>
             <p class="contact-note">Messages sent here reach the company directly.</p>
           </div>
           <a class="btn btn--ghost" href="contact.html">Contact page</a>
@@ -249,10 +249,10 @@ add({
         <div class="contact-card">
           <div>
             <span class="contact-label">Email</span>
-            <a class="contact-mail" href="mailto:dannyhub.hq@yahoo.com">dannyhub.hq@yahoo.com</a>
+            <a class="contact-mail" href="mailto:contact@dannyhub.cc.cd">contact@dannyhub.cc.cd</a>
             <p class="contact-note">Messages sent to this address arrive in the DannyHub inbox, and anything that needs a reply gets one.</p>
           </div>
-          <a class="btn btn--primary" href="mailto:dannyhub.hq@yahoo.com">Write an email</a>
+          <a class="btn btn--primary" href="mailto:contact@dannyhub.cc.cd">Write an email</a>
         </div>
       </div>
     </section>
@@ -276,7 +276,7 @@ add({
               </div>
               <div>
                 <dt>Email</dt>
-                <dd><a href="mailto:dannyhub.hq@yahoo.com">dannyhub.hq@yahoo.com</a></dd>
+                <dd><a href="mailto:contact@dannyhub.cc.cd">contact@dannyhub.cc.cd</a></dd>
               </div>
               <div>
                 <dt>Official website</dt>
@@ -309,7 +309,7 @@ add({
         <div class="prose">
           <div class="legal-meta">
             <span>Last updated: 26 December 2026</span>
-            <span>Applies to: dannyhub.hq@yahoo.com</span>
+            <span>Applies to: contact@dannyhub.cc.cd</span>
           </div>
 
           <p>This Privacy Policy explains how DannyHub ("DannyHub", "we", "us" or "our") handles information when you visit this website or contact us by email. It applies to this website and to the email we receive through the address published on it. It does not apply to any other website or service.</p>
@@ -337,7 +337,7 @@ add({
 
           <h2 id="who-we-are">1. Who we are</h2>
           <p>DannyHub is a product company that builds digital products. For the purposes of applicable data protection law, DannyHub is the controller of the personal information described in this policy, which means we decide why and how it is used.</p>
-          <p>You can reach us about anything in this policy at <a href="mailto:dannyhub.hq@yahoo.com">dannyhub.hq@yahoo.com</a>.</p>
+          <p>You can reach us about anything in this policy at <a href="mailto:contact@dannyhub.cc.cd">contact@dannyhub.cc.cd</a>.</p>
 
           <h2 id="information-you-provide">2. Information you provide</h2>
           <p>When you send us an email, we receive the information you choose to include: your email address, your name if you give it, the content of your message, and any files you attach. We may also receive technical information that your email provider includes with the message, such as the time it was sent.</p>
@@ -400,7 +400,7 @@ add({
             <li>receive information you gave us in a structured, portable format;</li>
             <li>withdraw consent you have given, without affecting processing that happened before you withdrew it.</li>
           </ul>
-          <p>To use any of these rights, email <a href="mailto:dannyhub.hq@yahoo.com">dannyhub.hq@yahoo.com</a> and tell us what you would like us to do. We may need to confirm your identity before we act. You also have the right to complain to your local data protection authority.</p>
+          <p>To use any of these rights, email <a href="mailto:contact@dannyhub.cc.cd">contact@dannyhub.cc.cd</a> and tell us what you would like us to do. We may need to confirm your identity before we act. You also have the right to complain to your local data protection authority.</p>
 
           <h2 id="children">12. Children</h2>
           <p>This website is not directed at children, and we do not knowingly collect personal information from children. If you believe that a child has sent us personal information, contact us and we will delete it.</p>
@@ -412,7 +412,7 @@ add({
           <p>We may update this policy if the website or the way we handle information changes. The version published on this page is the current one, and the date at the top shows when it last changed. If a change is significant, we will make that clear on this page.</p>
 
           <h2 id="contact">15. Contact</h2>
-          <p>Questions about this policy, or about how your information is handled, can be sent to <a href="mailto:dannyhub.hq@yahoo.com">dannyhub.hq@yahoo.com</a>. We will answer questions about privacy the same way we answer any other message.</p>
+          <p>Questions about this policy, or about how your information is handled, can be sent to <a href="mailto:contact@dannyhub.cc.cd">contact@dannyhub.cc.cd</a>. We will answer questions about privacy the same way we answer any other message.</p>
         </div>
       </div>
     </section>
@@ -464,7 +464,7 @@ add({
 
           <h2 id="who-we-are">1. Who we are</h2>
           <p>This website is operated by DannyHub, a product company that builds digital products. In these Terms, "DannyHub", "we", "us" and "our" refer to DannyHub, and "you" refers to the person using the site.</p>
-          <p>You can contact us at <a href="mailto:dannyhub.hq@yahoo.com">dannyhub.hq@yahoo.com</a>.</p>
+          <p>You can contact us at <a href="mailto:contact@dannyhub.cc.cd">contact@dannyhub.cc.cd</a>.</p>
 
           <h2 id="use-of-the-site">2. Use of the site</h2>
           <p>You may view, read and print pages from this website for your own information and for legitimate business purposes. You may share links to the site. No other use is permitted without our prior written permission.</p>
@@ -515,7 +515,7 @@ add({
           <p>If any part of these Terms is found to be invalid or unenforceable, that part will be treated as removed, and the remaining parts will continue to apply in full.</p>
 
           <h2 id="contact">13. Contact</h2>
-          <p>Questions about these Terms can be sent to <a href="mailto:dannyhub.hq@yahoo.com">dannyhub.hq@yahoo.com</a>.</p>
+          <p>Questions about these Terms can be sent to <a href="mailto:contact@dannyhub.cc.cd">contact@dannyhub.cc.cd</a>.</p>
         </div>
       </div>
     </section>
