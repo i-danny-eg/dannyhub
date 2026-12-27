@@ -81,8 +81,9 @@ function footer() {
             <h2>Connect</h2>
             <ul>
               <li><a href="mailto:${SITE.email}">${SITE.email}</a></li>
-              <li><a href="https://x.com/dannyhubhq" target="_blank" rel="noopener noreferrer">X</a></li>
               <li><a href="https://www.instagram.com/danny.hub.eg/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+              <li><a href="https://www.facebook.com/danny.hub.eg/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+              <li><a href="https://x.com/dannyhubhq" target="_blank" rel="noopener noreferrer">X</a></li>
               <li><a href="https://www.youtube.com/@dannyhubhq" target="_blank" rel="noopener noreferrer">YouTube</a></li>
               <li><a href="https://github.com/dannyhubhq" target="_blank" rel="noopener noreferrer">GitHub</a></li>
             </ul>

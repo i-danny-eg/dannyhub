@@ -14,6 +14,7 @@ const ALLOWED_EXTERNAL = new Set([
   'https://www.instagram.com/danny.hub.eg/',
   'https://www.youtube.com/@dannyhubhq',
   'https://github.com/dannyhubhq',
+  'https://www.facebook.com/danny.hub.eg/',
 ]);
 
 const PAGES = ['index.html', 'about.html', 'products.html', 'contact.html', 'privacy.html', 'terms.html', '404.html'];
