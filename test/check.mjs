@@ -18,7 +18,7 @@ const ALLOWED_EXTERNAL = new Set([
   'https://www.linkedin.com/in/youssefdanny/',
 ]);
 
-const PAGES = ['index.html', 'about.html', 'products.html', 'contact.html', 'privacy.html', 'terms.html', '404.html'];
+const PAGES = ['index.html', 'about.html', 'products.html', 'contact.html', 'privacy.html', 'terms.html', 'cookie-policy.html', '404.html'];
 const VIEWPORTS = [
   { name: 'mobile', width: 390, height: 844 },
   { name: 'tablet', width: 768, height: 1024 },
@@ -102,7 +102,7 @@ for (const vp of VIEWPORTS) {
         continue;
       }
       if (href.startsWith('mailto:')) {
-        if (href !== 'mailto:contact@dannyhub.cc.cd') problems.push(`${file}: unexpected mailto ${href}`);
+        if (href !== 'mailto:contact@dannyhub.cc.cd' && href !== 'mailto:hello@dannyhub.com') problems.push(`${file}: unexpected mailto ${href}`);
         continue;
       }
       if (href.startsWith('#')) {

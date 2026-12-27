@@ -527,6 +527,57 @@ add({
 });
 
 add({
+  file: 'cookie-policy.html',
+  active: '',
+  title: 'Cookie Policy — DannyHub',
+  description:
+    'What cookies are, which ones this DannyHub website uses (none for tracking), and how to control cookies in your browser.',
+  body: `    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Legal</p>
+        <h1 class="display">Cookie Policy</h1>
+        <p class="lead">What cookies are, and what this website does and does not use them for.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="prose">
+          <div class="legal-meta">
+            <span>Last updated: 27 December 2026</span>
+            <span>Applies to: this website</span>
+          </div>
+
+          <p>This Cookie Policy explains how cookies and similar technologies are used on the DannyHub website, and how you can control them. It should be read together with our <a href="privacy.html">Privacy Policy</a>.</p>
+
+          <h2 id="what-are-cookies">1. What cookies are</h2>
+          <p>A cookie is a small text file that a website asks your browser to store. Cookies are used to remember something between page loads or between visits, such as a preference or a signed-in session. Similar technologies, such as local storage, do much the same thing and are covered by the same rules.</p>
+
+          <h2 id="what-we-use">2. What this website uses</h2>
+          <p>This website does not set cookies, and it does not use local storage or similar technologies. It sets no analytics, advertising or tracking cookies, and it includes no third-party tracking scripts, pixels or social media widgets.</p>
+          <p>Because nothing beyond what is strictly necessary is stored, there is no cookie banner to accept: there is nothing optional to consent to.</p>
+
+          <h2 id="hosting">3. Hosting records</h2>
+          <p>The site is delivered by a hosting provider, which records standard technical information when pages are requested, such as the IP address the request came from, the time, the page requested and the browser identified in the request. Those are server logs, not cookies, and they are described in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+          <h2 id="third-parties">4. Links to other sites</h2>
+          <p>Pages on this site link to our profiles on other platforms. Those platforms are separate websites with their own cookies and their own policies. Nothing from them loads on this site, so simply reading a page here does not share information with them; that only happens once you follow a link and arrive on their site.</p>
+
+          <h2 id="control">5. How to control cookies</h2>
+          <p>You can set your browser to block cookies, to delete the ones already stored, or to warn you before a cookie is saved. Every major browser offers these controls in its settings or preferences. Blocking cookies will not stop this website from working, because it does not depend on them.</p>
+
+          <h2 id="changes">6. Changes to this policy</h2>
+          <p>If this website ever introduces cookies that are not strictly necessary, we will ask for your consent before they are set and update this page at the same time. The date at the top shows when this policy last changed.</p>
+
+          <h2 id="contact">7. Contact</h2>
+          <p>Questions about this policy can be sent to <a href="mailto:contact@dannyhub.cc.cd">contact@dannyhub.cc.cd</a>.</p>
+        </div>
+      </div>
+    </section>
+`,
+});
+
+add({
   file: '404.html',
   active: '',
   title: 'Page not found — DannyHub',
