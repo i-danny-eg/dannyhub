@@ -280,7 +280,7 @@ add({
               </div>
               <div>
                 <dt>Official website</dt>
-                <dd><a href="https://www.dannyhub.cc.cd/">www.dannyhub.cc.cd</a></dd>
+                <dd><a href="https://i-danny-eg.github.io/dannyhub/">i-danny-eg.github.io/dannyhub</a></dd>
               </div>
             </dl>
           </div>

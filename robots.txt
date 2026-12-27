@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.dannyhub.cc.cd/sitemap.xml
+Sitemap: https://i-danny-eg.github.io/dannyhub/sitemap.xml

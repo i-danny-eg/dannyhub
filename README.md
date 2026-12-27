@@ -50,7 +50,7 @@ The script loads every page at mobile, tablet and desktop widths and reports bro
 
 Deployed with GitHub Pages from the `main` branch, repository root. There is no build step on the host: the HTML files in this repository are the live pages.
 
-The site uses relative links throughout, so it works from a repository subpath as well as from a domain root. The published site is served at https://www.dannyhub.cc.cd, which is set as the Pages custom domain and recorded in the `CNAME` file.
+The site uses relative links throughout, so it works from a repository subpath as well as from a domain root.
 
 ## Notes
 

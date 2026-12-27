@@ -110,7 +110,7 @@ for (const vp of VIEWPORTS) {
         continue;
       }
       if (href.startsWith('http')) {
-        if (href.startsWith('https://www.dannyhub.cc.cd/')) continue; // the site's own published URL
+        if (href.startsWith('https://i-danny-eg.github.io/dannyhub/')) continue; // the site's own published URL
         if (ALLOWED_EXTERNAL.has(href)) continue;
         problems.push(`${file}: external link ${href}`);
         continue;
