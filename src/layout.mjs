@@ -1,6 +1,6 @@
 export const SITE = {
   name: 'DannyHub',
-  base: 'https://i-danny-eg.github.io/dannyhub/',
+  base: 'https://www.dannyhub.cc.cd/',
   email: 'dannyhub.hq@yahoo.com',
   copyright: '© 2020–2026 DannyHub. All rights reserved.',
   tagline: 'A product company building new digital products from first idea to daily use.',
