@@ -7,6 +7,14 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../repo
 const shots = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../shots');
 fs.mkdirSync(shots, { recursive: true });
 
+// The only outside links the site is allowed to carry: DannyHub's own accounts,
+// each checked live before it was added.
+const ALLOWED_EXTERNAL = new Set([
+  'https://x.com/dannyhubhq',
+  'https://www.instagram.com/danny.hub.eg/',
+  'https://www.youtube.com/@dannyhubhq',
+]);
+
 const PAGES = ['index.html', 'about.html', 'products.html', 'contact.html', 'privacy.html', 'terms.html', '404.html'];
 const VIEWPORTS = [
   { name: 'mobile', width: 390, height: 844 },
@@ -102,6 +110,7 @@ for (const vp of VIEWPORTS) {
       }
       if (href.startsWith('http')) {
         if (href.startsWith('https://i-danny-eg.github.io/dannyhub/')) continue; // the site's own published URL
+        if (ALLOWED_EXTERNAL.has(href)) continue;
         problems.push(`${file}: external link ${href}`);
         continue;
       }
