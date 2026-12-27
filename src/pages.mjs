@@ -275,6 +275,10 @@ add({
                 <dd>2020</dd>
               </div>
               <div>
+                <dt>Location</dt>
+                <dd>Alexandria, Egypt</dd>
+              </div>
+              <div>
                 <dt>Email</dt>
                 <dd><a href="mailto:contact@dannyhub.cc.cd">contact@dannyhub.cc.cd</a></dd>
               </div>
